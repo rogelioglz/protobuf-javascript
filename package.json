@@ -13,12 +13,12 @@
     "README.md"
   ],
   "devDependencies": {
-    "glob": "~7.1.4",
+    "glob": "~15.0.8",
     "google-closure-compiler": "20230802.0.0",
     "google-closure-deps": "20230802.0.0",
     "google-closure-library": "20230802.0.0",
     "gulp": "~5.0.0",
-    "jasmine": "~3.5.0"
+    "jasmine": "~3.6.1"
   },
   "scripts": {
     "prebuild": "node update-bazel-versions.js",
